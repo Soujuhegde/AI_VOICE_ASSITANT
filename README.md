@@ -225,17 +225,6 @@ D.O.R.A AI transforms hospital systems from **passive tools** into **intelligent
 
 ---
 
-## 📸 Screenshots
-
-*Add images here*
-
-```md
-![VAPI Setup](vapi/Vapi-Dashboard.png)
-![Conversation](vapi/ai assistant.png)
-```
-
----
-
 ## 📜 License
 
 This project is built for academic and hackathon purposes.
